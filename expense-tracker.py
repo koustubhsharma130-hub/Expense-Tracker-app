@@ -5,7 +5,7 @@ import csv
 from datetime import datetime
 
 DB_FILE = "expenses.db"
-MASTER_PASSWORD = "k2003"
+MASTER_PASSWORD = "your_password"
 
 
 # ---------------- DATABASE ----------------
